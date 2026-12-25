@@ -1,0 +1,25 @@
+{
+  "lang": "fa",
+  "name": "سارا رضایی",
+  "short_name": "سارا",
+  "role": "عکاس محصول و غذا",
+  "url": "https://card.example.com",
+  "theme": "ember",
+  "services": [
+    { "label": "عکاسی محصول", "icon": "camera", "at": [4.8, 6.0] },
+    { "label": "عکاسی غذا", "icon": "star", "at": [6.0, 7.2] },
+    { "label": "ویدیوی کوتاه", "icon": "web", "at": [7.2, 8.4] },
+    { "label": "طراحی صحنه", "icon": "design", "at": [8.4, 9.6] }
+  ],
+  "links": [
+    { "type": "phone", "value": "+98 900 000 0000", "label": "0900 000 0000" },
+    { "type": "website", "value": "https://example.com" },
+    { "type": "instagram", "value": "@example", "label": "@example" }
+  ],
+  "subtitles": [
+    [0.2, 2.2, "سلام، من سارا رضایی‌ام."],
+    [2.4, 4.6, "برای کسب‌وکارها عکس می‌گیرم:"],
+    [4.8, 9.6, "محصول، غذا، ویدیو و طراحی صحنه."],
+    [9.8, 12.0, "شماره‌م همین پایینه."]
+  ]
+}

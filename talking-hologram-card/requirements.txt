@@ -1,0 +1,9 @@
+numpy
+scipy
+opencv-python-headless
+onnxruntime
+librosa
+Pillow
+segno
+pymupdf
+playwright
